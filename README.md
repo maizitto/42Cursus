@@ -1,56 +1,48 @@
-# 42Cursus - All projects
+# 42Cursus
 
-# 1 LIBFT
+I miei progetti del Common Core di 42 Roma, dalle librerie in C ai programmi Unix e ai progetti grafici con MiniLibX.
 
-<img width="213" alt="POINTS" src="https://github.com/maizitto/42Cursus/assets/81831056/00c18b47-a9d0-4171-b4a6-0b482889abbc">
+## Progetti
 
-# 2 FT_PRINTF
+| Progetto | Contenuto | Punteggio Intra |
+| --- | --- | ---: |
+| [Libft](libft/) | Libreria in C per stringhe, memoria e liste concatenate. | 125 |
+| [ft_printf](ft_printf/) | Implementazione di `printf` con argomenti variadici e conversioni di base. | 100 |
+| [get_next_line](get_nextline/) | Lettura di una riga alla volta da un file descriptor. La versione bonus gestisce più descrittori. | 125 |
+| [Born2beroot](born2beroot/) | Firma della macchina virtuale configurata per il progetto di amministrazione Linux. | 125 |
+| [so_long](so_long/) | Gioco 2D con mappe `.ber`, oggetti da raccogliere e un’uscita da raggiungere. | 125 |
+| [push_swap](push_swap/) | Ordinamento di interi con due stack e un insieme ristretto di operazioni. | 125 |
+| [Pipex](pipex/) | Pipeline Unix in C con processi figli, pipe e redirezioni. | 125 |
+| [Philosophers](philosophers/philo/) | Simulazione dei filosofi a cena con thread e mutex. | 100 |
+| [Minishell](minishell/) | Shell in C con comandi built-in, variabili d’ambiente, pipe e redirezioni. | 125 |
+| [NetPractice](netpractice/) | Soluzioni dei dieci esercizi di indirizzamento IPv4 e routing. | 100 |
+| [cub3d](cub3d/) | Motore 3D con raycasting, texture e mappe `.cub`. | 115 |
 
-<img width="209" alt="Screen Shot 2024-01-18 at 3 31 19 PM" src="https://github.com/maizitto/42Cursus/assets/81831056/67d398b0-e802-494c-adc3-46b067a401d2">
+## Compilazione e avvio
 
+Esegui i comandi seguenti dalla radice della repo.
 
-# 3 GET_NEXTX_LINE
+**push_swap** stampa le operazioni necessarie a ordinare gli interi passati come argomenti.
 
-<img width="213" alt="POINTS" src="https://github.com/maizitto/42Cursus/assets/81831056/00c18b47-a9d0-4171-b4a6-0b482889abbc">
+```sh
+make -C push_swap
+./push_swap/push_swap 3 2 1
+```
 
+**Minishell** richiede GNU Readline.
 
-# 4 BORN2BEROOT
+```sh
+make -C minishell
+./minishell/minishell
+```
 
-<img width="213" alt="POINTS" src="https://github.com/maizitto/42Cursus/assets/81831056/00c18b47-a9d0-4171-b4a6-0b482889abbc">
+**cub3d** include MiniLibX. Su macOS servono gli strumenti di sviluppo di Xcode. Su Linux servono le librerie di sviluppo X11, Xext e zlib.
 
+```sh
+make -C cub3d
+(cd cub3d && ./cub3d maps/valid/normal.cub)
+```
 
-# 5 SO_LONG
-
-<img width="213" alt="POINTS" src="https://github.com/maizitto/42Cursus/assets/81831056/00c18b47-a9d0-4171-b4a6-0b482889abbc">
-
-<img width="831" alt="Screen Shot 2024-02-07 at 12 12 12 PM" src="https://github.com/maizitto/42Cursus/assets/81831056/06748855-8580-4f4a-8a3c-4cbf33209874">
-
-
-# 6 PUSH_SWAP
-
-<img width="213" alt="POINTS" src="https://github.com/maizitto/42Cursus/assets/81831056/00c18b47-a9d0-4171-b4a6-0b482889abbc">
-
-
-# 7 PIPEX
-
-<img width="213" alt="POINTS" src="https://github.com/maizitto/42Cursus/assets/81831056/00c18b47-a9d0-4171-b4a6-0b482889abbc">
-
-
-# 8 PHILOSOPHERS
-
-<img width="209" alt="Screen Shot 2024-01-18 at 3 31 19 PM" src="https://github.com/maizitto/42Cursus/assets/81831056/67d398b0-e802-494c-adc3-46b067a401d2">
-
-# 9 MINISHELL
-
-Sorgenti in `minishell/`. Valutazione Intra 125.
-Richiede GNU Readline. Compila dalla radice con `make -C minishell` e avvia con `./minishell/minishell`.
-
-# 10 CUB3D
-
-Sorgenti in `cub3d/`. Valutazione Intra 115.
-Compila dalla radice con `make -C cub3d`. Per avviarlo, entra in `cub3d/` ed esegui `./cub3d maps/valid/normal.cub`.
-Su macOS servono gli strumenti di sviluppo di Xcode. Su Linux servono le librerie di sviluppo X11, Xext e zlib.
-
----
+## Progetto di gruppo
 
 [ft_transcendence](https://github.com/itrustinshell/transcendence_noDocker)
